@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI',sans-serif;
+}
+body{
+    background: #ffffff;
+    color: #383838;
+}
+.container{
+    width: 1100px;
+    margin: auto;
+}
+.header{
+    background: #ffffff;
+    border-bottom: 1px solid #eeeeee;
+}
+.header-flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 0;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: bold;
+    color: #2b6cb0;
+}
+/* .logo-icon{
+    
+} */
+.nav a{
+    margin: 0 12px;
+    text-decoration: none;
+    color: #4a6fa5;
+ }
+ .btn-login{
+    padding: 8px 18px;
+    background:#2b6cb0;
+    color: #ffffff;
+    border: none;
+    border-radius: 20px;
+ }
+
+
+.hero{
+    background: url("https://static.vecteezy.com/system/resources/previews/018/773/377/large_2x/doctor-holding-stethoscope-in-hand-free-photo.jpg") center/cover no-repeat;
+    height: 500px;
+    display: flex;
+    align-items: center;
+}
+.hero-content{
+    padding-left: 800px;
+}
+.hero-content h1{
+    color: #2b6cb0;
+    margin-top: 100px;
+}
+.hero-content h4{
+    color: #2f3c49;
+}
+.btn-primary{
+    margin-top: 100px;
+    padding: 10px 22px;
+    background: #2b6cb0;
+    color: #ffffff;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.services{
+    background: #eaf1fb;
+    padding: 50px 0;
+    text-align: center;
+}
+.services h2{
+    color: #2b6cb0;
+    margin-bottom: 30px;
+}
+.service-cards{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+}
+.service-card{
+    height: 220px;
+    background:#ffffff;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+
+.help{
+    padding: 50px 0;
+    text-align: center;
+}
+.help h2{
+    color: #2b6cb0;
+    margin-bottom: 30px;
+}
+.help-cards{
+    display: flex;
+    justify-content: center;
+    gap:30px;
+}
+.help-card{
+    width: 280px;
+    border: 1px solid #cfe0f5;
+    border-radius: 15px;
+    padding: 15px;
+}
+.help-card img{
+    width: 100%;
+    border-radius: 10px;
+}
+.help-card p{
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+
+.footer{
+    background: #eaf1fb;
+    padding: 40px 0 20px;
+}
+.footer-grid{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+}
+.footer a{
+    display: block;
+    color: #4a6fa5;
+    text-decoration: none;
+    margin-bottom: 8px;
+}
+.footer input{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #cccccc;
+}
+copyright{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
